@@ -1,0 +1,25 @@
+# DataDog API Configuration
+datadog_api_key = "your-datadog-api-key-here"
+datadog_app_key = "your-datadog-app-key-here"
+
+# Service Configuration
+service_name = "my-web-service"
+main_metric  = "web.request"
+environment  = "production"
+
+# Notification Channels (optional)
+# Add your DataDog notification channel handles here
+notification_channels = ["@slack-my-channel", "@pagerduty-my-service"]
+
+# Latency Thresholds (in milliseconds)
+latency_threshold_warning  = 500
+latency_threshold_critical = 1000
+
+# Error Rate Thresholds (in percentage)
+error_rate_threshold_warning  = 5
+error_rate_threshold_critical = 10
+
+# Duration Thresholds (in seconds)
+duration_threshold_warning  = 30
+duration_threshold_critical = 60
+
